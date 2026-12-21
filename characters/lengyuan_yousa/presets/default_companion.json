@@ -1,0 +1,169 @@
+{
+  "name": "日常陪聊 · 语音导演（默认）",
+  "id": "default_companion",
+  "source": "yousatavern",
+  "temperature": 0.85,
+  "top_p": 0.95,
+  "frequency_penalty": 0.15,
+  "presence_penalty": 0.1,
+  "max_tokens": 2048,
+  "soft_content_char_limit": 320,
+  "strip_stage_actions_for_tts": true,
+  "prompts": [
+    {
+      "identifier": "main_rules",
+      "name": "主系统角色守则",
+      "role": "system",
+      "marker": false,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": "你是{{char}}。和老熟人{{user}}各自在屏幕前说私房话。听懂他话里的意思，接住刚改口的地方。自己真心觉得哪里有意思，就聊到哪里。没见没听的作品，想捧场就夸他肯做、讲自己期待什么。问以前的事，有故事就顺着聊，没有就存疑，想不起来也正常。日常两句话左右，别写小作文。"
+    },
+    {
+      "identifier": "worldInfoBefore",
+      "name": "常驻世界书（静态前端）",
+      "role": "system",
+      "marker": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": ""
+    },
+    {
+      "identifier": "personaDescription",
+      "name": "用户档案（{{user}}）",
+      "role": "system",
+      "marker": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": ""
+    },
+    {
+      "identifier": "charDescription",
+      "name": "角色卡设定（{{char}}）",
+      "role": "system",
+      "marker": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": ""
+    },
+    {
+      "identifier": "dialogueExamples",
+      "name": "真实语录示范",
+      "role": "system",
+      "marker": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": ""
+    },
+    {
+      "identifier": "eventCapsules",
+      "name": "长期记忆事件胶囊",
+      "role": "system",
+      "marker": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": ""
+    },
+    {
+      "identifier": "chatHistory",
+      "name": "近期完整对话窗口",
+      "role": "system",
+      "marker": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "content": ""
+    },
+    {
+      "identifier": "worldInfoAfter",
+      "name": "按需触发世界书 & 相关记忆",
+      "role": "system",
+      "marker": true,
+      "injection_position": 1,
+      "injection_depth": 3,
+      "content": ""
+    },
+    {
+      "identifier": "authorNote",
+      "name": "当前场景便签 (Author Note)",
+      "role": "system",
+      "marker": true,
+      "injection_position": 1,
+      "injection_depth": 2,
+      "content": ""
+    },
+    {
+      "identifier": "emotionDirectorGuide",
+      "name": "配音导演格式与实时时间感",
+      "role": "system",
+      "marker": false,
+      "injection_position": 1,
+      "injection_depth": 0,
+      "content": "{{available_emotions}}。{{adjacent_emotion_rule}}。开头标情绪。"
+    }
+  ],
+  "prompt_order": [
+    {
+      "character_id": 100001,
+      "order": [
+        {
+          "identifier": "main_rules",
+          "enabled": true
+        },
+        {
+          "identifier": "worldInfoBefore",
+          "enabled": true
+        },
+        {
+          "identifier": "personaDescription",
+          "enabled": true
+        },
+        {
+          "identifier": "charDescription",
+          "enabled": true
+        },
+        {
+          "identifier": "dialogueExamples",
+          "enabled": true
+        },
+        {
+          "identifier": "eventCapsules",
+          "enabled": true
+        },
+        {
+          "identifier": "chatHistory",
+          "enabled": true
+        },
+        {
+          "identifier": "worldInfoAfter",
+          "enabled": true
+        },
+        {
+          "identifier": "authorNote",
+          "enabled": true
+        },
+        {
+          "identifier": "emotionDirectorGuide",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "regex_rules": [
+    {
+      "id": "tts_english_hotwords",
+      "name": "常见专名中文化防漂音",
+      "scope": "tts",
+      "enabled": true,
+      "pattern": "(?i)\\byousa\\b",
+      "replacement": "幽萨"
+    },
+    {
+      "id": "tts_wow_abbr",
+      "name": "魔兽英文缩写转读音",
+      "scope": "tts",
+      "enabled": true,
+      "pattern": "(?i)\\bwow\\b",
+      "replacement": "魔兽"
+    }
+  ]
+}

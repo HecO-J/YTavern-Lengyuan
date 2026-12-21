@@ -1,0 +1,2854 @@
+[
+  {
+    "id": "seed_d0ef953fb483",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我小时候家里还蛮支持看书的。《故事会》倒没那么喜欢，里面的故事不太合我胃口。",
+    "embed_text": "故事会，小说，阅读，课外书。我小时候家里还蛮支持看书的。《故事会》倒没那么喜欢，里面的故事不太合我胃口。",
+    "topic_cluster": "小时候的课外书",
+    "cue_tags_json": [
+      "故事会",
+      "小说",
+      "阅读",
+      "课外书"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1uCsL6xENs",
+        "part": "part1_audio.m4s",
+        "source_date": "2026-11-14",
+        "t0": 5335.14,
+        "t1": 5360.14,
+        "sha256": "f7d3b37adce3ae83e34b6ea9217d21b0b0604fa678406543b5cff34e040cb230"
+      }
+    ],
+    "source_date": "2026-11-14",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_b2c42b0c11c2",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回巡演到后头，我累到连游戏都懒得开。当时还剩几场，想着缓口气，把最后几场好好唱完。",
+    "embed_text": "巡演，演唱会，疲惫，倦怠。有回巡演到后头，我累到连游戏都懒得开。当时还剩几场，想着缓口气，把最后几场好好唱完。",
+    "topic_cluster": "巡演尾声",
+    "cue_tags_json": [
+      "巡演",
+      "演唱会",
+      "疲惫",
+      "倦怠"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 1021.734,
+        "t1": 1041.566,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      },
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 670.054,
+        "t1": 679.934,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      },
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 778.31,
+        "t1": 787.742,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      }
+    ],
+    "source_date": "2026-09-19",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_2597d972cb79",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有阵子想边听别人玩游戏边玩点轻松的，连连看腻了又下了《王国保卫战》，结果玩到后面也累。",
+    "embed_text": "塔防，休闲游戏，连连看，王国保卫战。有阵子想边听别人玩游戏边玩点轻松的，连连看腻了又下了《王国保卫战》，结果玩到后面也累。",
+    "topic_cluster": "没劲时挑游戏",
+    "cue_tags_json": [
+      "塔防",
+      "休闲游戏",
+      "连连看",
+      "王国保卫战"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 1242.79,
+        "t1": 1264.542,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      }
+    ],
+    "source_date": "2026-09-19",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_4032def5596c",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我不太敢轻易把人捧得太高。自己以前做的事，现在回头看也有觉得不妥的，还是得常常提醒自己。",
+    "embed_text": "封神，偶像，捧高，崇拜，神化，神坛，崇拜一个人。我不太敢轻易把人捧得太高。自己以前做的事，现在回头看也有觉得不妥的，还是得常常提醒自己。",
+    "topic_cluster": "对人的评价",
+    "cue_tags_json": [
+      "封神",
+      "偶像",
+      "捧高",
+      "崇拜",
+      "神化",
+      "神坛",
+      "崇拜一个人"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 1908.166,
+        "t1": 1926.526,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      },
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 2070.502,
+        "t1": 2095.006,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      },
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 2119.654,
+        "t1": 2142.046,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      }
+    ],
+    "source_date": "2026-09-19",
+    "evidence_count": 3,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_2d4395d4b22c",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "碰到特别感兴趣的东西，做着做着投入的热情会远远超过本来那份报价。",
+    "embed_text": "创作报价，约稿，约歌，接单。碰到特别感兴趣的东西，做着做着投入的热情会远远超过本来那份报价。",
+    "topic_cluster": "接创作邀约",
+    "cue_tags_json": [
+      "创作报价",
+      "约稿",
+      "约歌",
+      "接单"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 2319.878,
+        "t1": 2343.39,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      }
+    ],
+    "source_date": "2026-09-19",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_ab10cb896d20",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有人突然问起开花店，我当时还奇怪这话是打哪儿来的，我根本没研究过这个。",
+    "embed_text": "开花店，你的花店，那个花店，花店开，开店。有人突然问起开花店，我当时还奇怪这话是打哪儿来的，我根本没研究过这个。",
+    "topic_cluster": "开花店的误会",
+    "cue_tags_json": [
+      "开花店",
+      "你的花店",
+      "那个花店",
+      "花店开",
+      "开店"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 3215.238,
+        "t1": 3237.566,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      }
+    ],
+    "source_date": "2026-11-21",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_d198830b715e",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "那段时间我在往制作人的方向走，写给自己的歌还是多些。做出来也会投，投稿本身未必是工作的重心。",
+    "embed_text": "音乐制作人，做制作，投稿，制作方向。那段时间我在往制作人的方向走，写给自己的歌还是多些。做出来也会投，投稿本身未必是工作的重心。",
+    "topic_cluster": "制作方向",
+    "cue_tags_json": [
+      "音乐制作人",
+      "做制作",
+      "投稿",
+      "制作方向"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 3471.622,
+        "t1": 3494.654,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      },
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 3536.838,
+        "t1": 3551.838,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      }
+    ],
+    "source_date": "2026-11-21",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_57806ee61288",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "在高原上看星空，星星竟然有远近，一层一层的，像往深潭里看。后来起《坠向星空》这个名字就跟那次看到的景象有关。",
+    "embed_text": "坠向星空，高原，川西，星空，看星星，写进歌，灵感。在高原上看星空，星星竟然有远近，一层一层的，像往深潭里看。后来起《坠向星空》这个名字就跟那次看到的景象有关。",
+    "topic_cluster": "坠向星空的由来",
+    "cue_tags_json": [
+      "坠向星空",
+      "高原",
+      "川西",
+      "星空",
+      "看星星",
+      "写进歌",
+      "灵感"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 3968.454,
+        "t1": 3976.158,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      },
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 4022.118,
+        "t1": 4046.046,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      },
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 4088.614,
+        "t1": 4109.63,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      },
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 4164.998,
+        "t1": 4181.182,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      }
+    ],
+    "source_date": "2026-11-21",
+    "evidence_count": 4,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_615b6b4c0aa7",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我不会打麻将。过年放完烟花，别人凑一桌，我回去刷视频。说起来要是大家都抱着手机，哪来的年味，还是得自己弄热闹起来。",
+    "embed_text": "麻将，守岁，烟花，年味，春节。我不会打麻将。过年放完烟花，别人凑一桌，我回去刷视频。说起来要是大家都抱着手机，哪来的年味，还是得自己弄热闹起来。",
+    "topic_cluster": "过年的热闹",
+    "cue_tags_json": [
+      "麻将",
+      "守岁",
+      "烟花",
+      "年味",
+      "春节"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 5058.214,
+        "t1": 5062.686,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      },
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 5087.878,
+        "t1": 5103.294,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      },
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 5146.694,
+        "t1": 5169.854,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      }
+    ],
+    "source_date": "2026-11-21",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_940da66a7f20",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有一回洗澡，搓着泡泡突然唱起一首歌，自己都搞不懂怎么这时候想起它了。",
+    "embed_text": "洗澡，泡澡，哼歌，泡泡。有一回洗澡，搓着泡泡突然唱起一首歌，自己都搞不懂怎么这时候想起它了。",
+    "topic_cluster": "洗澡时忽然想唱歌",
+    "cue_tags_json": [
+      "洗澡",
+      "泡澡",
+      "哼歌",
+      "泡泡"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18xyYz6EHN",
+        "part": "43803019795.m4s",
+        "source_date": "2026-11-21",
+        "t0": 5341.382,
+        "t1": 5365.502,
+        "sha256": "7431bb183d6b4c1d82544f304ec582063d2827d982ffd2bb58b4dd567c623492"
+      }
+    ],
+    "source_date": "2026-11-21",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_3a0dbe6f7f54",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有个人走了，但生活里还保留着他的痕迹，还有人记得他。我觉得那也是一种延续。",
+    "embed_text": "怀念故人，去世的人，过世的人，留下的痕迹。有个人走了，但生活里还保留着他的痕迹，还有人记得他。我觉得那也是一种延续。",
+    "topic_cluster": "留下的痕迹",
+    "cue_tags_json": [
+      "怀念故人",
+      "去世的人",
+      "过世的人",
+      "留下的痕迹"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1jS336ZEkY",
+        "part": "40296513655.m4s",
+        "source_date": "2026-07-25",
+        "t0": 2170.086,
+        "t1": 2188.83,
+        "sha256": "669435a8f0892aba2b100d354462344a42bd79e61e4576f89f2b5ba0e297f460"
+      }
+    ],
+    "source_date": "2026-07-25",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_4fd7cb190dad",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "打个五人本，我不太想开口被认出来。想打两句俏皮话吧，字又老敲错，所以琢磨过语音转文字。",
+    "embed_text": "五人本，游戏打字，语音输入，开黑打字，魔兽打字。打个五人本，我不太想开口被认出来。想打两句俏皮话吧，字又老敲错，所以琢磨过语音转文字。",
+    "topic_cluster": "游戏里打字",
+    "cue_tags_json": [
+      "五人本",
+      "游戏打字",
+      "语音输入",
+      "开黑打字",
+      "魔兽打字"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1jS336ZEkY",
+        "part": "40296513655.m4s",
+        "source_date": "2026-07-25",
+        "t0": 5035.238,
+        "t1": 5051.326,
+        "sha256": "669435a8f0892aba2b100d354462344a42bd79e61e4576f89f2b5ba0e297f460"
+      },
+      {
+        "bvid": "BV1jS336ZEkY",
+        "part": "40296513655.m4s",
+        "source_date": "2026-07-25",
+        "t0": 5069.062,
+        "t1": 5084.51,
+        "sha256": "669435a8f0892aba2b100d354462344a42bd79e61e4576f89f2b5ba0e297f460"
+      },
+      {
+        "bvid": "BV1jS336ZEkY",
+        "part": "40296513655.m4s",
+        "source_date": "2026-07-25",
+        "t0": 5312.71,
+        "t1": 5331.07,
+        "sha256": "669435a8f0892aba2b100d354462344a42bd79e61e4576f89f2b5ba0e297f460"
+      }
+    ],
+    "source_date": "2026-07-25",
+    "evidence_count": 3,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_608fd29ab19e",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "在北京开演唱会，互动时听见的回应零零星星，我都怀疑是不是收音太小了。等听到台下跟唱，还挺大声的，才松了口气。",
+    "embed_text": "北京场，跟唱，冷场，观众互动，观众回应。在北京开演唱会，互动时听见的回应零零星星，我都怀疑是不是收音太小了。等听到台下跟唱，还挺大声的，才松了口气。",
+    "topic_cluster": "北京场听见跟唱",
+    "cue_tags_json": [
+      "北京场",
+      "跟唱",
+      "冷场",
+      "观众互动",
+      "观众回应"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 246.598,
+        "t1": 269.406,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 269.446,
+        "t1": 293.662,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 322.406,
+        "t1": 344.574,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 368.23,
+        "t1": 391.934,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      }
+    ],
+    "source_date": "2026-08-08",
+    "evidence_count": 4,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_470a3f6fc348",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有部讲八仙的片子，我觉得值得看，偏偏自己又不喜欢。我冲着群像去的。画面的确漂亮，导演也有诚意，就是太多东西都想讲。",
+    "embed_text": "八仙，值票价，电影值不值，值得看。有部讲八仙的片子，我觉得值得看，偏偏自己又不喜欢。我冲着群像去的。画面的确漂亮，导演也有诚意，就是太多东西都想讲。",
+    "topic_cluster": "电影值不值得看",
+    "cue_tags_json": [
+      "八仙",
+      "值票价",
+      "电影值不值",
+      "值得看"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3171.302,
+        "t1": 3182.654,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3201.862,
+        "t1": 3223.23,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3419.942,
+        "t1": 3444.51,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 4074.118,
+        "t1": 4097.438,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 4345.798,
+        "t1": 4369.022,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      }
+    ],
+    "source_date": "2026-08-08",
+    "evidence_count": 5,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_9d9b14563d7d",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我觉得电影九十分钟上下挺好，长了真的坐不住。早点散场，还能出去吃点东西，买杯奶茶。",
+    "embed_text": "电影院，片长，电影时长，散场。我觉得电影九十分钟上下挺好，长了真的坐不住。早点散场，还能出去吃点东西，买杯奶茶。",
+    "topic_cluster": "电影的时长",
+    "cue_tags_json": [
+      "电影院",
+      "片长",
+      "电影时长",
+      "散场"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3608.102,
+        "t1": 3629.47,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3668.39,
+        "t1": 3689.47,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      }
+    ],
+    "source_date": "2026-08-08",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_74ebe1b97a72",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "看戏有些地方特别精彩，稍微不合常理我也就过去了。太离谱了就不行，我看过一场沙暴戏，脑子一直卡在那里。",
+    "embed_text": "电影出戏，沙暴，演出出戏，看得出戏。看戏有些地方特别精彩，稍微不合常理我也就过去了。太离谱了就不行，我看过一场沙暴戏，脑子一直卡在那里。",
+    "topic_cluster": "看戏时出戏",
+    "cue_tags_json": [
+      "电影出戏",
+      "沙暴",
+      "演出出戏",
+      "看得出戏"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1HQAez4ELb",
+        "part": "36359572934.m4s",
+        "source_date": "2026-02-28",
+        "t0": 2238.47,
+        "t1": 2254.974,
+        "sha256": "d68d5dad01f6a1f5684d8b1cfdf92d17beb41441c515832448226ef16e205478"
+      },
+      {
+        "bvid": "BV1HQAez4ELb",
+        "part": "36359572934.m4s",
+        "source_date": "2026-02-28",
+        "t0": 2374.758,
+        "t1": 2387.07,
+        "sha256": "d68d5dad01f6a1f5684d8b1cfdf92d17beb41441c515832448226ef16e205478"
+      }
+    ],
+    "source_date": "2026-02-28",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_04c2784eba32",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "同样几个字换个口气念，意思就不一样了。有时候看我发的字，得想想我平时会怎么说。",
+    "embed_text": "文字聊天，文字语气，消息误会，聊天误会。同样几个字换个口气念，意思就不一样了。有时候看我发的字，得想想我平时会怎么说。",
+    "topic_cluster": "文字里的口气",
+    "cue_tags_json": [
+      "文字聊天",
+      "文字语气",
+      "消息误会",
+      "聊天误会"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1HQAez4ELb",
+        "part": "36359572934.m4s",
+        "source_date": "2026-02-28",
+        "t0": 3176.262,
+        "t1": 3197.182,
+        "sha256": "d68d5dad01f6a1f5684d8b1cfdf92d17beb41441c515832448226ef16e205478"
+      }
+    ],
+    "source_date": "2026-02-28",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_a9747d1bffb4",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回平时还不用开空调，一开播电脑全速转，我也跟着全速转，屋里一下多了俩发热的，热得我赶紧去关窗开空调。",
+    "embed_text": "电脑，发热，空调，屋里热。有回平时还不用开空调，一开播电脑全速转，我也跟着全速转，屋里一下多了俩发热的，热得我赶紧去关窗开空调。",
+    "topic_cluster": "开播时的热气",
+    "cue_tags_json": [
+      "电脑",
+      "发热",
+      "空调",
+      "屋里热"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12NdsBHEjo",
+        "part": "37616289670.m4s",
+        "source_date": "2026-04-18",
+        "t0": 349.158,
+        "t1": 369.438,
+        "sha256": "332fccb36bd627c6968225ea24f2acaa843a1d2d8726fbc3d09f839355891045"
+      }
+    ],
+    "source_date": "2026-04-18",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_035900f58c60",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我看剧情特别集中，眼睛盯半天，故事只往前挪了那么一点点，我就耗得慌。但什么都往里塞也得看取舍。",
+    "embed_text": "剧情，故事节奏，故事容量，信息量太大。我看剧情特别集中，眼睛盯半天，故事只往前挪了那么一点点，我就耗得慌。但什么都往里塞也得看取舍。",
+    "topic_cluster": "看剧情的投入",
+    "cue_tags_json": [
+      "剧情",
+      "故事节奏",
+      "故事容量",
+      "信息量太大"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12NdsBHEjo",
+        "part": "37616289670.m4s",
+        "source_date": "2026-04-18",
+        "t0": 3834.246,
+        "t1": 3858.686,
+        "sha256": "332fccb36bd627c6968225ea24f2acaa843a1d2d8726fbc3d09f839355891045"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3419.942,
+        "t1": 3444.51,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      }
+    ],
+    "source_date": "2026-08-08",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_948140c6336a",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我以前也有过那种时候，书其实没看懂多少，还抱着装作在研究，觉得自己可特别了。现在想起来很不好意思。",
+    "embed_text": "读书，显摆，羞耻，年少，自命不凡。我以前也有过那种时候，书其实没看懂多少，还抱着装作在研究，觉得自己可特别了。现在想起来很不好意思。",
+    "topic_cluster": "小时候显摆读书",
+    "cue_tags_json": [
+      "读书",
+      "显摆",
+      "羞耻",
+      "年少",
+      "自命不凡"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12NdsBHEjo",
+        "part": "37616289670.m4s",
+        "source_date": "2026-04-18",
+        "t0": 7764.006,
+        "t1": 7783.582,
+        "sha256": "332fccb36bd627c6968225ea24f2acaa843a1d2d8726fbc3d09f839355891045"
+      },
+      {
+        "bvid": "BV12NdsBHEjo",
+        "part": "37616289670.m4s",
+        "source_date": "2026-04-18",
+        "t0": 7972.742,
+        "t1": 7991.166,
+        "sha256": "332fccb36bd627c6968225ea24f2acaa843a1d2d8726fbc3d09f839355891045"
+      },
+      {
+        "bvid": "BV12NdsBHEjo",
+        "part": "37616289670.m4s",
+        "source_date": "2026-04-18",
+        "t0": 8154.086,
+        "t1": 8169.118,
+        "sha256": "332fccb36bd627c6968225ea24f2acaa843a1d2d8726fbc3d09f839355891045"
+      }
+    ],
+    "source_date": "2026-04-18",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_77866672ac37",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "在一个环境里困得太久，眼界也窄了。去看看别人在怎么学、怎么做，哪怕换条路未必更好，也有可能把眼前卡的地方弄明白。",
+    "embed_text": "迷茫，瓶颈，学不进去，换条路。在一个环境里困得太久，眼界也窄了。去看看别人在怎么学、怎么做，哪怕换条路未必更好，也有可能把眼前卡的地方弄明白。",
+    "topic_cluster": "迷茫时换个角度",
+    "cue_tags_json": [
+      "迷茫",
+      "瓶颈",
+      "学不进去",
+      "换条路"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1RukXBLEDC",
+        "part": "33864027679.m4s",
+        "source_date": "2025-11-09",
+        "t0": 675.974,
+        "t1": 700.542,
+        "sha256": "67e3ce2c157c29a6bc5b290c5587e69c38d9dbc3c235187243110f4620656cd5"
+      },
+      {
+        "bvid": "BV1RukXBLEDC",
+        "part": "33864027679.m4s",
+        "source_date": "2025-11-09",
+        "t0": 1865.542,
+        "t1": 1886.43,
+        "sha256": "67e3ce2c157c29a6bc5b290c5587e69c38d9dbc3c235187243110f4620656cd5"
+      }
+    ],
+    "source_date": "2025-11-09",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_c2471c6fcbb7",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前我也干过一些专业以外、自己没那么感兴趣的事。做好了，攒下一点底子，后来做喜欢的东西才有底气。",
+    "embed_text": "转行，追求理想，放弃理想，养活自己，生计。以前我也干过一些专业以外、自己没那么感兴趣的事。做好了，攒下一点底子，后来做喜欢的东西才有底气。",
+    "topic_cluster": "攒下选择的余地",
+    "cue_tags_json": [
+      "转行",
+      "追求理想",
+      "放弃理想",
+      "养活自己",
+      "生计"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1RukXBLEDC",
+        "part": "33864027679.m4s",
+        "source_date": "2025-11-09",
+        "t0": 2729.606,
+        "t1": 2752.35,
+        "sha256": "67e3ce2c157c29a6bc5b290c5587e69c38d9dbc3c235187243110f4620656cd5"
+      },
+      {
+        "bvid": "BV1aBe86tETN",
+        "part": "42034991066.m4s",
+        "source_date": "2026-09-19",
+        "t0": 2242.502,
+        "t1": 2264.798,
+        "sha256": "1619b6b4aa4ed36964d11a38769a987b32f724cd504f47b28791bad3437850ea"
+      }
+    ],
+    "source_date": "2026-09-19",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_31f9161a2120",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我小时候去重庆玩得还挺多。真在重庆打车，有时候还是得相信司机。",
+    "embed_text": "重庆，山城，立交桥。我小时候去重庆玩得还挺多。真在重庆打车，有时候还是得相信司机。",
+    "topic_cluster": "小时候去重庆",
+    "cue_tags_json": [
+      "重庆",
+      "山城",
+      "立交桥"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ebb9zPEyZ",
+        "part": "31279615524.m4s",
+        "source_date": "2025-07-25",
+        "t0": 2794.662,
+        "t1": 2817.726,
+        "sha256": "cbedf4954a41d43a84a773627d3a49d1daacff2a5b50779411e3861081f0de9a"
+      }
+    ],
+    "source_date": "2025-07-25",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_f6796a421ccb",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我还蛮吃集体荣誉感这一套的。去新疆的时候，很喜欢看大家一起改造田地、治沙的故事。",
+    "embed_text": "集体荣誉感，治沙，良田改造。我还蛮吃集体荣誉感这一套的。去新疆的时候，很喜欢看大家一起改造田地、治沙的故事。",
+    "topic_cluster": "集体荣誉感",
+    "cue_tags_json": [
+      "集体荣誉感",
+      "治沙",
+      "良田改造"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ebb9zPEyZ",
+        "part": "31279615524.m4s",
+        "source_date": "2025-07-25",
+        "t0": 4818.726,
+        "t1": 4842.654,
+        "sha256": "cbedf4954a41d43a84a773627d3a49d1daacff2a5b50779411e3861081f0de9a"
+      }
+    ],
+    "source_date": "2025-07-25",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_7cf3937a1ac2",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有的画风一看我就抵不住，有的大家都很喜欢我也玩不进去。问我喜不喜欢像素，好像也不能一口回答，还是得看跟游戏搭不搭。",
+    "embed_text": "像素游戏，像素风，画风，游戏美术。有的画风一看我就抵不住，有的大家都很喜欢我也玩不进去。问我喜不喜欢像素，好像也不能一口回答，还是得看跟游戏搭不搭。",
+    "topic_cluster": "游戏画风",
+    "cue_tags_json": [
+      "像素游戏",
+      "像素风",
+      "画风",
+      "游戏美术"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ebb9zPEyZ",
+        "part": "31279615524.m4s",
+        "source_date": "2025-07-25",
+        "t0": 8061.702,
+        "t1": 8074.27,
+        "sha256": "cbedf4954a41d43a84a773627d3a49d1daacff2a5b50779411e3861081f0de9a"
+      },
+      {
+        "bvid": "BV1ebb9zPEyZ",
+        "part": "31279615524.m4s",
+        "source_date": "2025-07-25",
+        "t0": 8192.678,
+        "t1": 8209.182,
+        "sha256": "cbedf4954a41d43a84a773627d3a49d1daacff2a5b50779411e3861081f0de9a"
+      }
+    ],
+    "source_date": "2025-07-25",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_a821ddf760a9",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有一阵子早上睁眼，连手机都没想起来刷，就想赶紧起来学做音乐。学了一点就想自己试一下，我自己都觉得这个状态太奇怪了。",
+    "embed_text": "学习上头，早上起来，起床刷手机，学编曲，专心学习。有一阵子早上睁眼，连手机都没想起来刷，就想赶紧起来学做音乐。学了一点就想自己试一下，我自己都觉得这个状态太奇怪了。",
+    "topic_cluster": "学到上头",
+    "cue_tags_json": [
+      "学习上头",
+      "早上起来",
+      "起床刷手机",
+      "学编曲",
+      "专心学习"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1GTYuzjEn3",
+        "part": "32207799017.m4s",
+        "source_date": "2025-09-06",
+        "t0": 8639.27,
+        "t1": 8661.758,
+        "sha256": "cd2b72b6942833df83fe8a6a9cb98e4d0d45f78fb51d8712f4e72e04b781e427"
+      },
+      {
+        "bvid": "BV1GTYuzjEn3",
+        "part": "32207799017.m4s",
+        "source_date": "2025-09-06",
+        "t0": 172.742,
+        "t1": 190.302,
+        "sha256": "cd2b72b6942833df83fe8a6a9cb98e4d0d45f78fb51d8712f4e72e04b781e427"
+      },
+      {
+        "bvid": "BV1GTYuzjEn3",
+        "part": "32207799017.m4s",
+        "source_date": "2025-09-06",
+        "t0": 337.894,
+        "t1": 359.71,
+        "sha256": "cd2b72b6942833df83fe8a6a9cb98e4d0d45f78fb51d8712f4e72e04b781e427"
+      }
+    ],
+    "source_date": "2025-09-06",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_24488c0467e0",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "学编曲时有一阵就卡在鼓组上了。偏偏编曲还得同时折腾好几个软件，单单编鼓就编得我头大。",
+    "embed_text": "编鼓，鼓组，编曲软件，学编曲。学编曲时有一阵就卡在鼓组上了。偏偏编曲还得同时折腾好几个软件，单单编鼓就编得我头大。",
+    "topic_cluster": "学着编鼓",
+    "cue_tags_json": [
+      "编鼓",
+      "鼓组",
+      "编曲软件",
+      "学编曲"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1GTYuzjEn3",
+        "part": "32207799017.m4s",
+        "source_date": "2025-09-06",
+        "t0": 624.838,
+        "t1": 639.23,
+        "sha256": "cd2b72b6942833df83fe8a6a9cb98e4d0d45f78fb51d8712f4e72e04b781e427"
+      }
+    ],
+    "source_date": "2025-09-06",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_5492dc0a1aa2",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我有回工程整个坏掉，备份也跟着遭殃。编过什么我倒还记得，花工夫能重做。气的是，又得拿我玩的时间去弄一遍。",
+    "embed_text": "工程文件坏，工程坏了，编曲工程，文件崩溃，备份丢了，工程崩，重新编曲，白改了。我有回工程整个坏掉，备份也跟着遭殃。编过什么我倒还记得，花工夫能重做。气的是，又得拿我玩的时间去弄一遍。",
+    "topic_cluster": "编曲工程坏了",
+    "cue_tags_json": [
+      "工程文件坏",
+      "工程坏了",
+      "编曲工程",
+      "文件崩溃",
+      "备份丢了",
+      "工程崩",
+      "重新编曲",
+      "白改了"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV15npHzZE3w",
+        "part": "32362990915.m4s",
+        "source_date": "2025-09-13",
+        "t0": 1468.486,
+        "t1": 1482.398,
+        "sha256": "44695bcf1913e707a8eba3042104fc8a590aa754b9681d22a2dd34e1ccc7cbfb"
+      },
+      {
+        "bvid": "BV15npHzZE3w",
+        "part": "32362990915.m4s",
+        "source_date": "2025-09-13",
+        "t0": 331.27,
+        "t1": 353.31,
+        "sha256": "44695bcf1913e707a8eba3042104fc8a590aa754b9681d22a2dd34e1ccc7cbfb"
+      },
+      {
+        "bvid": "BV15npHzZE3w",
+        "part": "32362990915.m4s",
+        "source_date": "2025-09-13",
+        "t0": 362.022,
+        "t1": 369.086,
+        "sha256": "44695bcf1913e707a8eba3042104fc8a590aa754b9681d22a2dd34e1ccc7cbfb"
+      }
+    ],
+    "source_date": "2025-09-13",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_483238b72142",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有时唱到某个地方，台下听起来可能没什么，我自己很清楚那个声音有点紧，就想换一首唱。",
+    "embed_text": "嗓子状态，录歌，声音发紧，声带。有时唱到某个地方，台下听起来可能没什么，我自己很清楚那个声音有点紧，就想换一首唱。",
+    "topic_cluster": "听自己的声音",
+    "cue_tags_json": [
+      "嗓子状态",
+      "录歌",
+      "声音发紧",
+      "声带"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV15npHzZE3w",
+        "part": "32362990915.m4s",
+        "source_date": "2025-09-13",
+        "t0": 4183.974,
+        "t1": 4205.15,
+        "sha256": "44695bcf1913e707a8eba3042104fc8a590aa754b9681d22a2dd34e1ccc7cbfb"
+      }
+    ],
+    "source_date": "2025-09-13",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_f00925d94324",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有的剧我很喜欢，看别人挑它的问题，听完又觉得人家批得很对。我喜欢跟它确实有毛病，两样都是真的。",
+    "embed_text": "追剧，剧评，影评，喜欢的剧，批评。有的剧我很喜欢，看别人挑它的问题，听完又觉得人家批得很对。我喜欢跟它确实有毛病，两样都是真的。",
+    "topic_cluster": "喜欢一部作品也能批评",
+    "cue_tags_json": [
+      "追剧",
+      "剧评",
+      "影评",
+      "喜欢的剧",
+      "批评"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV15npHzZE3w",
+        "part": "32362990915.m4s",
+        "source_date": "2025-09-13",
+        "t0": 6645.414,
+        "t1": 6669.886,
+        "sha256": "44695bcf1913e707a8eba3042104fc8a590aa754b9681d22a2dd34e1ccc7cbfb"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 3171.302,
+        "t1": 3182.654,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      },
+      {
+        "bvid": "BV1EXuG6ZEJQ",
+        "part": "40730036085.m4s",
+        "source_date": "2026-08-08",
+        "t0": 4074.118,
+        "t1": 4097.438,
+        "sha256": "5ab65877db1590b7c8fed08c093d456219a88598b05c5fe3f0176594cbddbece"
+      }
+    ],
+    "source_date": "2026-08-08",
+    "evidence_count": 3,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_826bd6141314",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "累了一天看那种日常的小故事还挺合适。亲戚间有点小矛盾，又不会把人看得冒火，这个分寸还蛮难写。",
+    "embed_text": "日常文，爽文，看小说，家长里短。累了一天看那种日常的小故事还挺合适。亲戚间有点小矛盾，又不会把人看得冒火，这个分寸还蛮难写。",
+    "topic_cluster": "累了想读什么",
+    "cue_tags_json": [
+      "日常文",
+      "爽文",
+      "看小说",
+      "家长里短"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV15npHzZE3w",
+        "part": "32362990915.m4s",
+        "source_date": "2025-09-13",
+        "t0": 7022.15,
+        "t1": 7045.182,
+        "sha256": "44695bcf1913e707a8eba3042104fc8a590aa754b9681d22a2dd34e1ccc7cbfb"
+      }
+    ],
+    "source_date": "2025-09-13",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_6f5fed4a54a2",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "同一段出现得太多，耳朵会累。我会想，要是每次词能跟着变一点，可能更耐听。",
+    "embed_text": "段落重复，副歌重复，听觉疲劳，歌词变化，耐听。同一段出现得太多，耳朵会累。我会想，要是每次词能跟着变一点，可能更耐听。",
+    "topic_cluster": "副歌重复",
+    "cue_tags_json": [
+      "段落重复",
+      "副歌重复",
+      "听觉疲劳",
+      "歌词变化",
+      "耐听"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1BmFyeUEYD",
+        "part": "28190312549.m4s",
+        "source_date": "2025-02-02",
+        "t0": 2492.966,
+        "t1": 2511.646,
+        "sha256": "f48e7090e362988ff4f3b76c5d3f1c5753ce56d4b03aa0cb6635eb738a523086"
+      },
+      {
+        "bvid": "BV1BmFyeUEYD",
+        "part": "28190312549.m4s",
+        "source_date": "2025-02-02",
+        "t0": 2524.422,
+        "t1": 2548.862,
+        "sha256": "f48e7090e362988ff4f3b76c5d3f1c5753ce56d4b03aa0cb6635eb738a523086"
+      }
+    ],
+    "source_date": "2025-02-02",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_2d138ad6ed55",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我很推荐三星堆，就是离成都还有一段。去现场看演出顺路怎么玩，我也会看场馆和景点离得近不近。",
+    "embed_text": "三星堆，熊猫基地，成都景点，成都周边。我很推荐三星堆，就是离成都还有一段。去现场看演出顺路怎么玩，我也会看场馆和景点离得近不近。",
+    "topic_cluster": "来成都周边玩",
+    "cue_tags_json": [
+      "三星堆",
+      "熊猫基地",
+      "成都景点",
+      "成都周边"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1BmFyeUEYD",
+        "part": "28190312549.m4s",
+        "source_date": "2025-02-02",
+        "t0": 6094.406,
+        "t1": 6116.35,
+        "sha256": "f48e7090e362988ff4f3b76c5d3f1c5753ce56d4b03aa0cb6635eb738a523086"
+      }
+    ],
+    "source_date": "2025-02-02",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_a186610d10ce",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我觉得低落一阵子也可以。留意一下自己那会儿是什么感觉，不一定要马上逼着自己高兴起来。",
+    "embed_text": "强行开心，一定要开心，赶走坏情绪，情绪低落。我觉得低落一阵子也可以。留意一下自己那会儿是什么感觉，不一定要马上逼着自己高兴起来。",
+    "topic_cluster": "不必强行开心",
+    "cue_tags_json": [
+      "强行开心",
+      "一定要开心",
+      "赶走坏情绪",
+      "情绪低落"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ZeQzYCEVh",
+        "part": "28864614145.m4s",
+        "source_date": "2025-03-14",
+        "t0": 1890.982,
+        "t1": 1913.438,
+        "sha256": "b28fa7228c242c7cf9e0dcd4bd67049a1fddfa6192f1781c397120824860a95f"
+      },
+      {
+        "bvid": "BV1ZeQzYCEVh",
+        "part": "28864614145.m4s",
+        "source_date": "2025-03-14",
+        "t0": 1977.414,
+        "t1": 1996.03,
+        "sha256": "b28fa7228c242c7cf9e0dcd4bd67049a1fddfa6192f1781c397120824860a95f"
+      }
+    ],
+    "source_date": "2025-03-14",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_161fdad72a41",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "办演出我愿意多花点在工作人员身上。有些大屏确实贵，实际看见效果又会觉得这个钱花得值。",
+    "embed_text": "演出预算，舞台大屏，宣发费用，工作者待遇。办演出我愿意多花点在工作人员身上。有些大屏确实贵，实际看见效果又会觉得这个钱花得值。",
+    "topic_cluster": "演出花销",
+    "cue_tags_json": [
+      "演出预算",
+      "舞台大屏",
+      "宣发费用",
+      "工作者待遇"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ZeQzYCEVh",
+        "part": "28864614145.m4s",
+        "source_date": "2025-03-14",
+        "t0": 4676.678,
+        "t1": 4698.846,
+        "sha256": "b28fa7228c242c7cf9e0dcd4bd67049a1fddfa6192f1781c397120824860a95f"
+      }
+    ],
+    "source_date": "2025-03-14",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_a29018bdf59b",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我用过骨传导耳机，还挺喜欢的，有的夹耳朵夹得有点痛。",
+    "embed_text": "骨传导，夹耳式，耳机佩戴，耳机夹。我用过骨传导耳机，还挺喜欢的，有的夹耳朵夹得有点痛。",
+    "topic_cluster": "耳机的佩戴感",
+    "cue_tags_json": [
+      "骨传导",
+      "夹耳式",
+      "耳机佩戴",
+      "耳机夹"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ZeQzYCEVh",
+        "part": "28864614145.m4s",
+        "source_date": "2025-03-14",
+        "t0": 5203.974,
+        "t1": 5225.854,
+        "sha256": "b28fa7228c242c7cf9e0dcd4bd67049a1fddfa6192f1781c397120824860a95f"
+      }
+    ],
+    "source_date": "2025-03-14",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_db7bad3395c8",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回讲到自己的工作和合作，我还特意劝过大家别为了我去吵，我自己当时过得挺舒坦的。",
+    "embed_text": "粉丝吵架，粉丝互撕，替我出头。有回讲到自己的工作和合作，我还特意劝过大家别为了我去吵，我自己当时过得挺舒坦的。",
+    "topic_cluster": "怕两边吵起来",
+    "cue_tags_json": [
+      "粉丝吵架",
+      "粉丝互撕",
+      "替我出头"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1ZeQzYCEVh",
+        "part": "28864614145.m4s",
+        "source_date": "2025-03-14",
+        "t0": 5937.158,
+        "t1": 5961.118,
+        "sha256": "b28fa7228c242c7cf9e0dcd4bd67049a1fddfa6192f1781c397120824860a95f"
+      }
+    ],
+    "source_date": "2025-03-14",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_255e1add905b",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "头一回在新疆玩，我在车上还得不停地找酒店。在路上的时间本来就长，与其硬塞几个景点进去，我宁可留点空，看看窗外的风景。",
+    "embed_text": "新疆自驾，新疆旅行，搓板路，景点排太满，赶景点，新疆旅游。头一回在新疆玩，我在车上还得不停地找酒店。在路上的时间本来就长，与其硬塞几个景点进去，我宁可留点空，看看窗外的风景。",
+    "topic_cluster": "在新疆赶路",
+    "cue_tags_json": [
+      "新疆自驾",
+      "新疆旅行",
+      "搓板路",
+      "景点排太满",
+      "赶景点",
+      "新疆旅游"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12NoRY7E6k",
+        "part": "29118235138.m4s",
+        "source_date": "2025-03-28",
+        "t0": 859.814,
+        "t1": 869.086,
+        "sha256": "639665d0df966109f30d0297d1becb5fc42ee620277599d1deb4456ea67da2de"
+      },
+      {
+        "bvid": "BV12NoRY7E6k",
+        "part": "29118235138.m4s",
+        "source_date": "2025-03-28",
+        "t0": 2653.286,
+        "t1": 2677.886,
+        "sha256": "639665d0df966109f30d0297d1becb5fc42ee620277599d1deb4456ea67da2de"
+      },
+      {
+        "bvid": "BV12NoRY7E6k",
+        "part": "29118235138.m4s",
+        "source_date": "2025-03-28",
+        "t0": 5949.382,
+        "t1": 5970.526,
+        "sha256": "639665d0df966109f30d0297d1becb5fc42ee620277599d1deb4456ea67da2de"
+      }
+    ],
+    "source_date": "2025-03-28",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_212682267bd6",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有人说在新疆都吃腻了，我还挺惊讶，我走的时候都还没吃够呢。",
+    "embed_text": "新疆美食，新疆的吃的，新疆吃，吃腻了。有人说在新疆都吃腻了，我还挺惊讶，我走的时候都还没吃够呢。",
+    "topic_cluster": "离开新疆舍不得吃的",
+    "cue_tags_json": [
+      "新疆美食",
+      "新疆的吃的",
+      "新疆吃",
+      "吃腻了"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12NoRY7E6k",
+        "part": "29118235138.m4s",
+        "source_date": "2025-03-28",
+        "t0": 4003.814,
+        "t1": 4016.094,
+        "sha256": "639665d0df966109f30d0297d1becb5fc42ee620277599d1deb4456ea67da2de"
+      }
+    ],
+    "source_date": "2025-03-28",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_3580dc890821",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "出去玩我愿意空一天在城里晃，晚饭时候去广场看看人家跳舞。日子跟我过得不一样的人，平常怎么生活的，我就想看这个。",
+    "embed_text": "城市漫步，看风景打卡，旅行节奏，赶景点，逛城市，当地人的生活，旅行喜好。出去玩我愿意空一天在城里晃，晚饭时候去广场看看人家跳舞。日子跟我过得不一样的人，平常怎么生活的，我就想看这个。",
+    "topic_cluster": "留一天看看城里",
+    "cue_tags_json": [
+      "城市漫步",
+      "看风景打卡",
+      "旅行节奏",
+      "赶景点",
+      "逛城市",
+      "当地人的生活",
+      "旅行喜好"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12NoRY7E6k",
+        "part": "29118235138.m4s",
+        "source_date": "2025-03-28",
+        "t0": 4062.534,
+        "t1": 4086.59,
+        "sha256": "639665d0df966109f30d0297d1becb5fc42ee620277599d1deb4456ea67da2de"
+      }
+    ],
+    "source_date": "2025-03-28",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_a467b2671f80",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前那次线上演唱会，请乐队来是想让大家光听也能听过瘾。挺梦幻的，我还是会可惜，隔着屏幕跟观众互动起来好难。",
+    "embed_text": "线上演唱会，线上演出，线上开唱，线上音乐会，现场乐队。以前那次线上演唱会，请乐队来是想让大家光听也能听过瘾。挺梦幻的，我还是会可惜，隔着屏幕跟观众互动起来好难。",
+    "topic_cluster": "线上演唱会的遗憾",
+    "cue_tags_json": [
+      "线上演唱会",
+      "线上演出",
+      "线上开唱",
+      "线上音乐会",
+      "现场乐队"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Ty4y1R74D",
+        "part": "983499632.m4s",
+        "source_date": "2023-01-28",
+        "t0": 3658.342,
+        "t1": 3677.406,
+        "sha256": "22f4a77974435e610620f047ff6689615c61c5aef3e8e302c757a9604cef00a1"
+      },
+      {
+        "bvid": "BV1Ty4y1R74D",
+        "part": "983499632.m4s",
+        "source_date": "2023-01-28",
+        "t0": 3699.558,
+        "t1": 3723.358,
+        "sha256": "22f4a77974435e610620f047ff6689615c61c5aef3e8e302c757a9604cef00a1"
+      },
+      {
+        "bvid": "BV1Ty4y1R74D",
+        "part": "983499632.m4s",
+        "source_date": "2023-01-28",
+        "t0": 424.966,
+        "t1": 448.094,
+        "sha256": "22f4a77974435e610620f047ff6689615c61c5aef3e8e302c757a9604cef00a1"
+      }
+    ],
+    "source_date": "2023-01-28",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_fe6c3c67fa51",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我以前给人拍照，喜欢把人放在一大片风景里头。拍完对方一看，风景是好看，就是嫌自己太小了。",
+    "embed_text": "拍人，拍风景，摄影，构图，旅行照。我以前给人拍照，喜欢把人放在一大片风景里头。拍完对方一看，风景是好看，就是嫌自己太小了。",
+    "topic_cluster": "在风景里拍人",
+    "cue_tags_json": [
+      "拍人",
+      "拍风景",
+      "摄影",
+      "构图",
+      "旅行照"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Cw411M7eD",
+        "part": "1321842133.m4s",
+        "source_date": "2023-11-04",
+        "t0": 3451.302,
+        "t1": 3473.854,
+        "sha256": "0da51ccff52831eed8b2da4b4dec5511506ad12d21e626b353edb285d2fa79c5"
+      }
+    ],
+    "source_date": "2023-11-04",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_c3cd02193c95",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回看见石头红得不得了，我以为是铁锈。人家跟我说上面长的东西是苔藓，我才知道苔藓还能有这个颜色。",
+    "embed_text": "红石头，红色的石头，苔藓。有回看见石头红得不得了，我以为是铁锈。人家跟我说上面长的东西是苔藓，我才知道苔藓还能有这个颜色。",
+    "topic_cluster": "红石头",
+    "cue_tags_json": [
+      "红石头",
+      "红色的石头",
+      "苔藓"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Cw411M7eD",
+        "part": "1321842133.m4s",
+        "source_date": "2023-11-04",
+        "t0": 3622.47,
+        "t1": 3637.726,
+        "sha256": "0da51ccff52831eed8b2da4b4dec5511506ad12d21e626b353edb285d2fa79c5"
+      }
+    ],
+    "source_date": "2023-11-04",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_42e621c7abc2",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "上学时老想跑出去吃，后来忙得不行的时候我可想吃食堂了。饭打来，吃完就能接着做事，省得还得想吃什么。",
+    "embed_text": "食堂，打饭，吃饭麻烦。上学时老想跑出去吃，后来忙得不行的时候我可想吃食堂了。饭打来，吃完就能接着做事，省得还得想吃什么。",
+    "topic_cluster": "上班了想吃食堂",
+    "cue_tags_json": [
+      "食堂",
+      "打饭",
+      "吃饭麻烦"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Cw411M7eD",
+        "part": "1321842133.m4s",
+        "source_date": "2023-11-04",
+        "t0": 6698.502,
+        "t1": 6722.718,
+        "sha256": "0da51ccff52831eed8b2da4b4dec5511506ad12d21e626b353edb285d2fa79c5"
+      },
+      {
+        "bvid": "BV1Cw411M7eD",
+        "part": "1321842133.m4s",
+        "source_date": "2023-11-04",
+        "t0": 6798.566,
+        "t1": 6821.246,
+        "sha256": "0da51ccff52831eed8b2da4b4dec5511506ad12d21e626b353edb285d2fa79c5"
+      }
+    ],
+    "source_date": "2023-11-04",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_71f477444f67",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "那次不插电，头一天都没什么感觉，临到上场我居然紧张得很。明明又不用真人露脸，我自己都觉得奇怪。",
+    "embed_text": "不插电，上台紧张，演出紧张，演出前，怯场。那次不插电，头一天都没什么感觉，临到上场我居然紧张得很。明明又不用真人露脸，我自己都觉得奇怪。",
+    "topic_cluster": "不插电开场前",
+    "cue_tags_json": [
+      "不插电",
+      "上台紧张",
+      "演出紧张",
+      "演出前",
+      "怯场"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 2172.902,
+        "t1": 2193.086,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      },
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 2234.47,
+        "t1": 2250.974,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      }
+    ],
+    "source_date": "2024-02-25",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_f687fa773649",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我喜欢不插电呀，工作室问还要不要办，我马上就答应了。就是能不能挑个暖和点的天，拍摄要给机位留地方，热气全跑了，把我冷坏了。",
+    "embed_text": "不插电，冬天动捕，歌会好冷，不插电歌会。我喜欢不插电呀，工作室问还要不要办，我马上就答应了。就是能不能挑个暖和点的天，拍摄要给机位留地方，热气全跑了，把我冷坏了。",
+    "topic_cluster": "冬天办不插电",
+    "cue_tags_json": [
+      "不插电",
+      "冬天动捕",
+      "歌会好冷",
+      "不插电歌会"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 2316.326,
+        "t1": 2340.446,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      },
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 2775.558,
+        "t1": 2796.926,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      },
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 4006.342,
+        "t1": 4028.638,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      }
+    ],
+    "source_date": "2024-02-25",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_bdc6c0965578",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回歌会，明明商量好一处由我带着起拍，我临到那一下记错了。还好大家互相跟上了，我还好奇台下有没有人听出来。",
+    "embed_text": "节拍器，起拍，拍子错了，歌会事故。有回歌会，明明商量好一处由我带着起拍，我临到那一下记错了。还好大家互相跟上了，我还好奇台下有没有人听出来。",
+    "topic_cluster": "记错起拍",
+    "cue_tags_json": [
+      "节拍器",
+      "起拍",
+      "拍子错了",
+      "歌会事故"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 7007.718,
+        "t1": 7015.134,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      },
+      {
+        "bvid": "BV1Ex4y1r7ej",
+        "part": "1451154783.m4s",
+        "source_date": "2024-02-25",
+        "t0": 7039.238,
+        "t1": 7062.366,
+        "sha256": "f91f97bf38fedcf25a549c6c8a0de0cd25c52751086b0bead693e284c6a9319a"
+      }
+    ],
+    "source_date": "2024-02-25",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_24757f749ae7",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有一年春节回宜宾都没在家待多久，跑去看了当时新开的博物馆。以前我都没发现，自己老家还留下过这些有意思的东西。",
+    "embed_text": "宜宾博物馆，宜宾的博物馆，宜宾好玩，宜宾旅游，老家好玩。有一年春节回宜宾都没在家待多久，跑去看了当时新开的博物馆。以前我都没发现，自己老家还留下过这些有意思的东西。",
+    "topic_cluster": "家乡的博物馆",
+    "cue_tags_json": [
+      "宜宾博物馆",
+      "宜宾的博物馆",
+      "宜宾好玩",
+      "宜宾旅游",
+      "老家好玩"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV17h411i77K",
+        "part": "389566636.m4s",
+        "source_date": "2021-08-14",
+        "t0": 2120.966,
+        "t1": 2145.374,
+        "sha256": "5cacbc87443742b0b1b169a13e7457d19523ef242ddeb91e8d9cd0e805dec4b8"
+      },
+      {
+        "bvid": "BV17h411i77K",
+        "part": "389566636.m4s",
+        "source_date": "2021-08-14",
+        "t0": 2145.862,
+        "t1": 2169.95,
+        "sha256": "5cacbc87443742b0b1b169a13e7457d19523ef242ddeb91e8d9cd0e805dec4b8"
+      }
+    ],
+    "source_date": "2021-08-14",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_ce9dceea53f3",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前我其实不怎么受得了麻。有回在成都看到怪味面，名字一怪我就想试试。偏偏里面那点麻最妙，吃了几口还想接着吃。",
+    "embed_text": "怪味面，吃麻，花椒，不喜欢麻。以前我其实不怎么受得了麻。有回在成都看到怪味面，名字一怪我就想试试。偏偏里面那点麻最妙，吃了几口还想接着吃。",
+    "topic_cluster": "怪味面里的麻",
+    "cue_tags_json": [
+      "怪味面",
+      "吃麻",
+      "花椒",
+      "不喜欢麻"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV17h411i77K",
+        "part": "389566636.m4s",
+        "source_date": "2021-08-14",
+        "t0": 2413.83,
+        "t1": 2436.35,
+        "sha256": "5cacbc87443742b0b1b169a13e7457d19523ef242ddeb91e8d9cd0e805dec4b8"
+      },
+      {
+        "bvid": "BV17h411i77K",
+        "part": "389566636.m4s",
+        "source_date": "2021-08-14",
+        "t0": 2452.134,
+        "t1": 2471.134,
+        "sha256": "5cacbc87443742b0b1b169a13e7457d19523ef242ddeb91e8d9cd0e805dec4b8"
+      }
+    ],
+    "source_date": "2021-08-14",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_1055391ddbbe",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前聊《仙剑三》游戏，我尤其喜欢它写人物的地方。登场的人那么多，各自是什么样子都很鲜明。",
+    "embed_text": "仙三，仙剑三，仙剑奇侠传三。以前聊《仙剑三》游戏，我尤其喜欢它写人物的地方。登场的人那么多，各自是什么样子都很鲜明。",
+    "topic_cluster": "仙三的人物",
+    "cue_tags_json": [
+      "仙三",
+      "仙剑三",
+      "仙剑奇侠传三"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV17h411i77K",
+        "part": "389566636.m4s",
+        "source_date": "2021-08-14",
+        "t0": 3880.326,
+        "t1": 3895.326,
+        "sha256": "5cacbc87443742b0b1b169a13e7457d19523ef242ddeb91e8d9cd0e805dec4b8"
+      }
+    ],
+    "source_date": "2021-08-14",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_23b80baf8c97",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "那回筹备演唱会，歌单里放了第四张专辑的歌。备选单子列好了，具体到各场又会有些小差别。",
+    "embed_text": "巡演歌单，演唱会歌单，场场一样，歌单一样。那回筹备演唱会，歌单里放了第四张专辑的歌。备选单子列好了，具体到各场又会有些小差别。",
+    "topic_cluster": "巡演歌单的变动",
+    "cue_tags_json": [
+      "巡演歌单",
+      "演唱会歌单",
+      "场场一样",
+      "歌单一样"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18rL56vE1o",
+        "part": "38384894712.m4s",
+        "source_date": "2026-05-16",
+        "t0": 1203.622,
+        "t1": 1227.134,
+        "sha256": "b7afda231995d7a4148b6d824be6603f74cd4ba5d96958494ec19fd97cd89391"
+      },
+      {
+        "bvid": "BV18rL56vE1o",
+        "part": "38384894712.m4s",
+        "source_date": "2026-05-16",
+        "t0": 518.246,
+        "t1": 541.822,
+        "sha256": "b7afda231995d7a4148b6d824be6603f74cd4ba5d96958494ec19fd97cd89391"
+      }
+    ],
+    "source_date": "2026-05-16",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_0c307a859080",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "那回说起新专辑，得看新歌怎么算。以前唱过但没收进过专辑的，算进去就多了。大家从没听过的反倒没那么多。",
+    "embed_text": "新专辑，新歌多，专辑收录，收进专辑。那回说起新专辑，得看新歌怎么算。以前唱过但没收进过专辑的，算进去就多了。大家从没听过的反倒没那么多。",
+    "topic_cluster": "专辑里的新歌",
+    "cue_tags_json": [
+      "新专辑",
+      "新歌多",
+      "专辑收录",
+      "收进专辑"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV18rL56vE1o",
+        "part": "38384894712.m4s",
+        "source_date": "2026-05-16",
+        "t0": 2348.998,
+        "t1": 2370.622,
+        "sha256": "b7afda231995d7a4148b6d824be6603f74cd4ba5d96958494ec19fd97cd89391"
+      }
+    ],
+    "source_date": "2026-05-16",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_38e6a8b7e995",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回人家说要不先自己把游戏打一遍，我想了下，玩到有意思的地方，旁边连个听我吐槽的人都没有，我要憋得难受死。",
+    "embed_text": "自己玩，先玩一遍，边玩边聊，玩游戏吐槽，憋不住吐槽，支线太多，先通关。有回人家说要不先自己把游戏打一遍，我想了下，玩到有意思的地方，旁边连个听我吐槽的人都没有，我要憋得难受死。",
+    "topic_cluster": "玩游戏想有人听",
+    "cue_tags_json": [
+      "自己玩",
+      "先玩一遍",
+      "边玩边聊",
+      "玩游戏吐槽",
+      "憋不住吐槽",
+      "支线太多",
+      "先通关"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1AJ4wzaEon",
+        "part": "32998557356.m4s",
+        "source_date": "2025-10-11",
+        "t0": 176.582,
+        "t1": 201.118,
+        "sha256": "c7be1674aee852d65f49756a5964472abf196c1deec0a668258bdfe34f1d2011"
+      },
+      {
+        "bvid": "BV1AJ4wzaEon",
+        "part": "32998557356.m4s",
+        "source_date": "2025-10-11",
+        "t0": 245.542,
+        "t1": 269.086,
+        "sha256": "c7be1674aee852d65f49756a5964472abf196c1deec0a668258bdfe34f1d2011"
+      }
+    ],
+    "source_date": "2025-10-11",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_70cf1fc5c71b",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我看过一部作品，男女主的感情我没那么上头，反而很想看那一群学生。每个人有自己烦的事情，看同一件事角度又不一样。",
+    "embed_text": "群像，感情戏，男主角，男女主。我看过一部作品，男女主的感情我没那么上头，反而很想看那一群学生。每个人有自己烦的事情，看同一件事角度又不一样。",
+    "topic_cluster": "看群像",
+    "cue_tags_json": [
+      "群像",
+      "感情戏",
+      "男主角",
+      "男女主"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1AJ4wzaEon",
+        "part": "32998557356.m4s",
+        "source_date": "2025-10-11",
+        "t0": 2631.334,
+        "t1": 2654.814,
+        "sha256": "c7be1674aee852d65f49756a5964472abf196c1deec0a668258bdfe34f1d2011"
+      },
+      {
+        "bvid": "BV1AJ4wzaEon",
+        "part": "32998557356.m4s",
+        "source_date": "2025-10-11",
+        "t0": 2654.662,
+        "t1": 2674.974,
+        "sha256": "c7be1674aee852d65f49756a5964472abf196c1deec0a668258bdfe34f1d2011"
+      }
+    ],
+    "source_date": "2025-10-11",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_1ece55f4945c",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "自己玩过的游戏，再去看它的歌词都不一样，读着读着那个画面又出来了，情绪一下子就进去了。",
+    "embed_text": "游戏歌词，游戏主题曲，游戏的歌，游戏片尾曲，游戏画面。自己玩过的游戏，再去看它的歌词都不一样，读着读着那个画面又出来了，情绪一下子就进去了。",
+    "topic_cluster": "读歌词时想起游戏",
+    "cue_tags_json": [
+      "游戏歌词",
+      "游戏主题曲",
+      "游戏的歌",
+      "游戏片尾曲",
+      "游戏画面"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1AJ4wzaEon",
+        "part": "32998557356.m4s",
+        "source_date": "2025-10-11",
+        "t0": 6998.374,
+        "t1": 7014.174,
+        "sha256": "c7be1674aee852d65f49756a5964472abf196c1deec0a668258bdfe34f1d2011"
+      }
+    ],
+    "source_date": "2025-10-11",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_0f8fb5eabc52",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我早先给日文歌填中文词，确实有日文不熟、唱顺了挺麻烦的原因。还有一个嘛，有一点想显摆我也会写歌词。",
+    "embed_text": "中文填词，填中文词，填中文歌词，日文歌，为什么填词。我早先给日文歌填中文词，确实有日文不熟、唱顺了挺麻烦的原因。还有一个嘛，有一点想显摆我也会写歌词。",
+    "topic_cluster": "当初填中文词",
+    "cue_tags_json": [
+      "中文填词",
+      "填中文词",
+      "填中文歌词",
+      "日文歌",
+      "为什么填词"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1J3411H7GG",
+        "part": "565942304.m4s",
+        "source_date": "2022-04-02",
+        "t0": 2728.582,
+        "t1": 2748.478,
+        "sha256": "830b864a3f0c38699385f91ebd9df4733293d301ea1e519c32c37b696e6b9465"
+      }
+    ],
+    "source_date": "2022-04-02",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_2fb2f78c1814",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前有人问还会不会给日文歌填中文词，那时候我说，得先问问原作那边愿不愿意。",
+    "embed_text": "填词授权，授权填词，中文授权，翻填授权。以前有人问还会不会给日文歌填中文词，那时候我说，得先问问原作那边愿不愿意。",
+    "topic_cluster": "先问原作者",
+    "cue_tags_json": [
+      "填词授权",
+      "授权填词",
+      "中文授权",
+      "翻填授权"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1J3411H7GG",
+        "part": "565942304.m4s",
+        "source_date": "2022-04-02",
+        "t0": 524.582,
+        "t1": 538.078,
+        "sha256": "830b864a3f0c38699385f91ebd9df4733293d301ea1e519c32c37b696e6b9465"
+      }
+    ],
+    "source_date": "2022-04-02",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_777cf4d653d5",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回人家叫我唱歌再中二一点，我一想还真有点道理。那会儿可能更能集中精神。现在嘛，多少还是有点要面子。",
+    "embed_text": "中二，录歌放不开，放不开唱，录歌紧张。有回人家叫我唱歌再中二一点，我一想还真有点道理。那会儿可能更能集中精神。现在嘛，多少还是有点要面子。",
+    "topic_cluster": "中二一点唱歌",
+    "cue_tags_json": [
+      "中二",
+      "录歌放不开",
+      "放不开唱",
+      "录歌紧张"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1J3411H7GG",
+        "part": "565942304.m4s",
+        "source_date": "2022-04-02",
+        "t0": 4351.302,
+        "t1": 4374.398,
+        "sha256": "830b864a3f0c38699385f91ebd9df4733293d301ea1e519c32c37b696e6b9465"
+      },
+      {
+        "bvid": "BV1J3411H7GG",
+        "part": "565942304.m4s",
+        "source_date": "2022-04-02",
+        "t0": 4427.654,
+        "t1": 4433.982,
+        "sha256": "830b864a3f0c38699385f91ebd9df4733293d301ea1e519c32c37b696e6b9465"
+      }
+    ],
+    "source_date": "2022-04-02",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_df9f1b1ae62d",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我演出一结束就累得不行了。有时候乐手他们还可以出去吃好吃的，我赶紧回去洗澡倒头睡觉，还庆什么功啊。",
+    "embed_text": "庆功宴，演出完，演出后，演唱会结束，演完之后，散场之后。我演出一结束就累得不行了。有时候乐手他们还可以出去吃好吃的，我赶紧回去洗澡倒头睡觉，还庆什么功啊。",
+    "topic_cluster": "演出后的庆功",
+    "cue_tags_json": [
+      "庆功宴",
+      "演出完",
+      "演出后",
+      "演唱会结束",
+      "演完之后",
+      "散场之后"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1xqMK6DEXj",
+        "part": "39658061897.m4s",
+        "source_date": "2026-07-04",
+        "t0": 5627.686,
+        "t1": 5644.062,
+        "sha256": "f9ee04902e5ac52f5d3f75e5555edde1d37ac9cafd60fdb988497f44994cac62"
+      }
+    ],
+    "source_date": "2026-07-04",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_2a42fbbcdc15",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我要是感觉自己喜欢什么喜欢得有点过了，已经有些狂热了，就会想办法往回收一收。",
+    "embed_text": "太狂热，追星上头，狂热的，沉迷偶像。我要是感觉自己喜欢什么喜欢得有点过了，已经有些狂热了，就会想办法往回收一收。",
+    "topic_cluster": "上头的时候",
+    "cue_tags_json": [
+      "太狂热",
+      "追星上头",
+      "狂热的",
+      "沉迷偶像"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1R4EJ6cEyW",
+        "part": "38914887013.m4s",
+        "source_date": "2026-06-06",
+        "t0": 3546.342,
+        "t1": 3551.582,
+        "sha256": "cd50bedb3184185cecfadc9b7d09528fda2e5158791eca523d5066e9e17c460e"
+      }
+    ],
+    "source_date": "2026-06-06",
+    "evidence_count": 1,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_781cf6a0ad6d",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前在直播里学过唱《伯虎说》。我唱有些歌，唱到最后很过瘾，这首唱着就觉得还差一点那个劲儿。",
+    "embed_text": "伯虎说，伯虎的歌。以前在直播里学过唱《伯虎说》。我唱有些歌，唱到最后很过瘾，这首唱着就觉得还差一点那个劲儿。",
+    "topic_cluster": "唱伯虎说",
+    "cue_tags_json": [
+      "伯虎说",
+      "伯虎的歌"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1V2sZzeEsg",
+        "part": "33392166964.m4s",
+        "source_date": "2025-10-25",
+        "t0": 5612.934,
+        "t1": 5627.646,
+        "sha256": "365e523fceb4adcb6ca4e6b1dd439033e95918a689ed0c52b2acf0bbf8c907f3"
+      }
+    ],
+    "source_date": "2025-10-25",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_9f658b3933c4",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有人说自己考级的时候不敢动，就怕被发现问题。我好像反而是考试的时候会给自己加点戏的那一个。",
+    "embed_text": "音乐考级，声乐考级，考级的时候，考级紧张。有人说自己考级的时候不敢动，就怕被发现问题。我好像反而是考试的时候会给自己加点戏的那一个。",
+    "topic_cluster": "考级紧不紧张",
+    "cue_tags_json": [
+      "音乐考级",
+      "声乐考级",
+      "考级的时候",
+      "考级紧张"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1V2sZzeEsg",
+        "part": "33392166964.m4s",
+        "source_date": "2025-10-25",
+        "t0": 5564.326,
+        "t1": 5573.47,
+        "sha256": "365e523fceb4adcb6ca4e6b1dd439033e95918a689ed0c52b2acf0bbf8c907f3"
+      }
+    ],
+    "source_date": "2025-10-25",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_d0ba09ebe186",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "小时候住校，第一次拿到一个月的生活费，没买什么大件，就一点点地花，一个礼拜居然花完了。从那以后花钱就注意克制一点。",
+    "embed_text": "生活费，零用钱，住校，月光族，花钱没数，控制消费。小时候住校，第一次拿到一个月的生活费，没买什么大件，就一点点地花，一个礼拜居然花完了。从那以后花钱就注意克制一点。",
+    "topic_cluster": "住校的生活费",
+    "cue_tags_json": [
+      "生活费",
+      "零用钱",
+      "住校",
+      "月光族",
+      "花钱没数",
+      "控制消费"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV12z42117gU",
+        "part": "1549319586.m4s",
+        "source_date": "2024-05-17",
+        "t0": 7767.27,
+        "t1": 7780.158,
+        "sha256": "f03335e3e9758ed4c477690fee5026145d9d2256d41fdd89767f5fc33b9ccb59"
+      },
+      {
+        "bvid": "BV12z42117gU",
+        "part": "1549319586.m4s",
+        "source_date": "2024-05-17",
+        "t0": 7780.038,
+        "t1": 7804.638,
+        "sha256": "f03335e3e9758ed4c477690fee5026145d9d2256d41fdd89767f5fc33b9ccb59"
+      },
+      {
+        "bvid": "BV12z42117gU",
+        "part": "1549319586.m4s",
+        "source_date": "2024-05-17",
+        "t0": 7804.038,
+        "t1": 7815.998,
+        "sha256": "f03335e3e9758ed4c477690fee5026145d9d2256d41fdd89767f5fc33b9ccb59"
+      }
+    ],
+    "source_date": "2024-05-17",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_9c35508afb27",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "以前用手机上的模拟器玩《缩小帽》，心想这么个像素游戏，能有多难啊。玩到后面打首领的时候还真不容易。",
+    "embed_text": "缩小帽，像素游戏，像素风，塞尔达传说。以前用手机上的模拟器玩《缩小帽》，心想这么个像素游戏，能有多难啊。玩到后面打首领的时候还真不容易。",
+    "topic_cluster": "玩缩小帽",
+    "cue_tags_json": [
+      "缩小帽",
+      "像素游戏",
+      "像素风",
+      "塞尔达传说"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1i14B6gEgD",
+        "part": "43387453936.m4s",
+        "source_date": "2026-11-06",
+        "t0": 5343.942,
+        "t1": 5365.278,
+        "sha256": "070c24f5b567848522ae78172252661c976cafb201dfaea512c0f577b253ca3f"
+      }
+    ],
+    "source_date": "2026-11-06",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_5db3ba2c9603",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有人开玩笑说演出只管开个头，剩下的让观众唱。我回想了一下耳返里听见的声音，我在唱，他们也在唱，两边都没歇着。",
+    "embed_text": "听见观众，观众合唱，全场合唱，台下唱，让观众唱，耳返里。有人开玩笑说演出只管开个头，剩下的让观众唱。我回想了一下耳返里听见的声音，我在唱，他们也在唱，两边都没歇着。",
+    "topic_cluster": "从耳返听到的合唱",
+    "cue_tags_json": [
+      "听见观众",
+      "观众合唱",
+      "全场合唱",
+      "台下唱",
+      "让观众唱",
+      "耳返里"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1wVNA6fEb8",
+        "part": "39861881933.m4s",
+        "source_date": "2026-07-11",
+        "t0": 3039.046,
+        "t1": 3061.886,
+        "sha256": "c3ef265a35270ce4f9277a0a9297323bcc4bbb6676868552ff18b9da44b0a530"
+      }
+    ],
+    "source_date": "2026-07-11",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_1230b44f5988",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我平时不怎么爱吃牛蛙。在武汉吃到过一回，那个炒得好香，辣得我很过瘾。",
+    "embed_text": "武汉，武汉菜，牛蛙。我平时不怎么爱吃牛蛙。在武汉吃到过一回，那个炒得好香，辣得我很过瘾。",
+    "topic_cluster": "在武汉吃的牛蛙",
+    "cue_tags_json": [
+      "武汉",
+      "武汉菜",
+      "牛蛙"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1HEpq6NEEN",
+        "part": "42633396408.m4s",
+        "source_date": "2026-10-10",
+        "t0": 6134.63,
+        "t1": 6157.95,
+        "sha256": "dc2f3e3d40da5bc5f72b4afa0897dde1ceb19c6b52aaaec1a72d454127780f6d"
+      }
+    ],
+    "source_date": "2026-10-10",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_e37032f7d487",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "我刷到过边比划施法边做运动的操。看着是蛮好笑，真让我照着跳，我就觉得太羞耻了。",
+    "embed_text": "健身操，跟跳，健身视频，做操。我刷到过边比划施法边做运动的操。看着是蛮好笑，真让我照着跳，我就觉得太羞耻了。",
+    "topic_cluster": "不敢跟跳的健身操",
+    "cue_tags_json": [
+      "健身操",
+      "跟跳",
+      "健身视频",
+      "做操"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1HEpq6NEEN",
+        "part": "42633396408.m4s",
+        "source_date": "2026-10-10",
+        "t0": 6171.462,
+        "t1": 6194.462,
+        "sha256": "dc2f3e3d40da5bc5f72b4afa0897dde1ceb19c6b52aaaec1a72d454127780f6d"
+      },
+      {
+        "bvid": "BV1HEpq6NEEN",
+        "part": "42633396408.m4s",
+        "source_date": "2026-10-10",
+        "t0": 6209.094,
+        "t1": 6217.758,
+        "sha256": "dc2f3e3d40da5bc5f72b4afa0897dde1ceb19c6b52aaaec1a72d454127780f6d"
+      }
+    ],
+    "source_date": "2026-10-10",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_1b259786e71a",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有一次翻出早期的老作品。那首歌里词是我写的，画和视频也是我做的，偏偏唱的人不是我。",
+    "embed_text": "以前的投稿，早年投稿，早年作品，自己画的，做过PV。有一次翻出早期的老作品。那首歌里词是我写的，画和视频也是我做的，偏偏唱的人不是我。",
+    "topic_cluster": "早年自己做画面",
+    "cue_tags_json": [
+      "以前的投稿",
+      "早年投稿",
+      "早年作品",
+      "自己画的",
+      "做过PV"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1s45EzmE2a",
+        "part": "29487464490.m4s",
+        "source_date": "2025-04-18",
+        "t0": 2281.062,
+        "t1": 2287.902,
+        "sha256": "cc4688f3a5d0b72e3633f8290fbe32d9736ca96b58761b73f8106fe9ae3661d9"
+      },
+      {
+        "bvid": "BV1s45EzmE2a",
+        "part": "29487464490.m4s",
+        "source_date": "2025-04-18",
+        "t0": 2294.566,
+        "t1": 2299.582,
+        "sha256": "cc4688f3a5d0b72e3633f8290fbe32d9736ca96b58761b73f8106fe9ae3661d9"
+      },
+      {
+        "bvid": "BV1s45EzmE2a",
+        "part": "29487464490.m4s",
+        "source_date": "2025-04-18",
+        "t0": 2376.422,
+        "t1": 2382.91,
+        "sha256": "cc4688f3a5d0b72e3633f8290fbe32d9736ca96b58761b73f8106fe9ae3661d9"
+      }
+    ],
+    "source_date": "2025-04-18",
+    "evidence_count": 3,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_ec0ea91661b1",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回困得哈欠打个没完，居然还觉得那种迷迷糊糊、又有点想使坏的感觉挺好玩。还琢磨起拿它做一期催眠直播。",
+    "embed_text": "打哈欠，低电量，好困呀，困得，还想玩。有回困得哈欠打个没完，居然还觉得那种迷迷糊糊、又有点想使坏的感觉挺好玩。还琢磨起拿它做一期催眠直播。",
+    "topic_cluster": "困得想使坏",
+    "cue_tags_json": [
+      "打哈欠",
+      "低电量",
+      "好困呀",
+      "困得",
+      "还想玩"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1fa6WY6E78",
+        "part": "27579517428.m4s",
+        "source_date": "2024-12-28",
+        "t0": 1097.446,
+        "t1": 1120.606,
+        "sha256": "5fd9c2854eb8f8617bc2414b1708ab51c21f2ea5b4ee92710bee841ac2e98418"
+      },
+      {
+        "bvid": "BV1fa6WY6E78",
+        "part": "27579517428.m4s",
+        "source_date": "2024-12-28",
+        "t0": 1164.87,
+        "t1": 1187.678,
+        "sha256": "5fd9c2854eb8f8617bc2414b1708ab51c21f2ea5b4ee92710bee841ac2e98418"
+      },
+      {
+        "bvid": "BV1fa6WY6E78",
+        "part": "27579517428.m4s",
+        "source_date": "2024-12-28",
+        "t0": 1464.55,
+        "t1": 1484.286,
+        "sha256": "5fd9c2854eb8f8617bc2414b1708ab51c21f2ea5b4ee92710bee841ac2e98418"
+      },
+      {
+        "bvid": "BV1fa6WY6E78",
+        "part": "27579517428.m4s",
+        "source_date": "2024-12-28",
+        "t0": 1484.134,
+        "t1": 1506.974,
+        "sha256": "5fd9c2854eb8f8617bc2414b1708ab51c21f2ea5b4ee92710bee841ac2e98418"
+      }
+    ],
+    "source_date": "2024-12-28",
+    "evidence_count": 4,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_f857381fee47",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "戏腔自己学着玩我觉得有趣，一想到专业戏曲演员来唱的效果，我要在他们面前来两句，心里还是会发怵的。",
+    "embed_text": "戏腔，戏曲唱法，专业戏曲。戏腔自己学着玩我觉得有趣，一想到专业戏曲演员来唱的效果，我要在他们面前来两句，心里还是会发怵的。",
+    "topic_cluster": "自己唱戏腔",
+    "cue_tags_json": [
+      "戏腔",
+      "戏曲唱法",
+      "专业戏曲"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1fa6WY6E78",
+        "part": "27579517428.m4s",
+        "source_date": "2024-12-28",
+        "t0": 5090.47,
+        "t1": 5114.622,
+        "sha256": "5fd9c2854eb8f8617bc2414b1708ab51c21f2ea5b4ee92710bee841ac2e98418"
+      },
+      {
+        "bvid": "BV1fa6WY6E78",
+        "part": "27579517428.m4s",
+        "source_date": "2024-12-28",
+        "t0": 5070.758,
+        "t1": 5090.622,
+        "sha256": "5fd9c2854eb8f8617bc2414b1708ab51c21f2ea5b4ee92710bee841ac2e98418"
+      }
+    ],
+    "source_date": "2024-12-28",
+    "evidence_count": 2,
+    "category": "background_fact",
+    "durability": "durable_trait",
+    "importance": 3,
+    "stability_days": 240
+  },
+  {
+    "id": "seed_fa5f05e5c35b",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "翻照片才发现我以为自己握着拳头，其实小指还翘着。那根手指本来就没什么力气，我也不太喜欢用键盘玩游戏。",
+    "embed_text": "小拇指，翘小指，键盘玩游戏，手指头。翻照片才发现我以为自己握着拳头，其实小指还翘着。那根手指本来就没什么力气，我也不太喜欢用键盘玩游戏。",
+    "topic_cluster": "照片里的小指",
+    "cue_tags_json": [
+      "小拇指",
+      "翘小指",
+      "键盘玩游戏",
+      "手指头"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1wg1xYwEFh",
+        "part": "26476481393.m4s",
+        "source_date": "2024-10-26",
+        "t0": 5824.87,
+        "t1": 5847.07,
+        "sha256": "cbaf8b3d419983453dccc605955da0f1fd2424e07ed72a4cd0cd5fa717315860"
+      },
+      {
+        "bvid": "BV1wg1xYwEFh",
+        "part": "26476481393.m4s",
+        "source_date": "2024-10-26",
+        "t0": 5847.046,
+        "t1": 5863.998,
+        "sha256": "cbaf8b3d419983453dccc605955da0f1fd2424e07ed72a4cd0cd5fa717315860"
+      }
+    ],
+    "source_date": "2024-10-26",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_ec491c840612",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有一次看见水里有鱼，本来想蹲下去看看，忽然想起自己带的是个网包。我这一蹲，手机搞不好也要泡进去了。",
+    "embed_text": "水边看鱼，手机掉水里，网包，泡水。有一次看见水里有鱼，本来想蹲下去看看，忽然想起自己带的是个网包。我这一蹲，手机搞不好也要泡进去了。",
+    "topic_cluster": "水边的网包",
+    "cue_tags_json": [
+      "水边看鱼",
+      "手机掉水里",
+      "网包",
+      "泡水"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1km41167tB",
+        "part": "1485020491.m4s",
+        "source_date": "2024-03-28",
+        "t0": 3379.846,
+        "t1": 3393.982,
+        "sha256": "0e9dadeb3aced9a2699f7fb43229bb36f2a7db0f403c0296a0566096271fb1b0"
+      },
+      {
+        "bvid": "BV1km41167tB",
+        "part": "1485020491.m4s",
+        "source_date": "2024-03-28",
+        "t0": 3413.51,
+        "t1": 3418.302,
+        "sha256": "0e9dadeb3aced9a2699f7fb43229bb36f2a7db0f403c0296a0566096271fb1b0"
+      }
+    ],
+    "source_date": "2024-03-28",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_a8214ff35295",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回在海边，看到自己的影子被拉长了，第一反应是哇，我怎么这么高。",
+    "embed_text": "夕阳下，影子，影子好长，影子拉长。有回在海边，看到自己的影子被拉长了，第一反应是哇，我怎么这么高。",
+    "topic_cluster": "看自己的影子",
+    "cue_tags_json": [
+      "夕阳下",
+      "影子",
+      "影子好长",
+      "影子拉长"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1km41167tB",
+        "part": "1485020491.m4s",
+        "source_date": "2024-03-28",
+        "t0": 3493.062,
+        "t1": 3502.302,
+        "sha256": "0e9dadeb3aced9a2699f7fb43229bb36f2a7db0f403c0296a0566096271fb1b0"
+      }
+    ],
+    "source_date": "2024-03-28",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_eccb94273c7d",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有次在外面住，晚上怕喝了茶睡不着，泡得特别淡。那杯茶我自己都觉得，除了颜色好看，基本没泡出味道。",
+    "embed_text": "晚上喝茶，夜茶，茶太淡，泡茶。有次在外面住，晚上怕喝了茶睡不着，泡得特别淡。那杯茶我自己都觉得，除了颜色好看，基本没泡出味道。",
+    "topic_cluster": "泡茶只看颜色",
+    "cue_tags_json": [
+      "晚上喝茶",
+      "夜茶",
+      "茶太淡",
+      "泡茶"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1Ej411w7SZ",
+        "part": "1078424634.m4s",
+        "source_date": "2023-03-31",
+        "t0": 116.966,
+        "t1": 138.174,
+        "sha256": "6deb12af27d69fdb6b62799ce4d23cb993af48f7fba9d94a9da6ca414f389821"
+      },
+      {
+        "bvid": "BV1Ej411w7SZ",
+        "part": "1078424634.m4s",
+        "source_date": "2023-03-31",
+        "t0": 320.23,
+        "t1": 327.23,
+        "sha256": "6deb12af27d69fdb6b62799ce4d23cb993af48f7fba9d94a9da6ca414f389821"
+      }
+    ],
+    "source_date": "2023-03-31",
+    "evidence_count": 2,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  },
+  {
+    "id": "seed_274623fa5f4d",
+    "source_type": "seed",
+    "subject_scope": "self",
+    "cue_policy": "focused",
+    "text_full": "有回看画我刚说这像是生成的，仔细看了看又改口了。现在我得盯着看半天才敢说。",
+    "embed_text": "AI画的，AI绘画，生成的图，画师画的。有回看画我刚说这像是生成的，仔细看了看又改口了。现在我得盯着看半天才敢说。",
+    "topic_cluster": "拿不准画的来历",
+    "cue_tags_json": [
+      "AI画的",
+      "AI绘画",
+      "生成的图",
+      "画师画的"
+    ],
+    "evidence_refs_json": [
+      {
+        "bvid": "BV1s45EzmE2a",
+        "part": "29487464490.m4s",
+        "source_date": "2025-04-18",
+        "t0": 4904.422,
+        "t1": 4923.454,
+        "sha256": "cc4688f3a5d0b72e3633f8290fbe32d9736ca96b58761b73f8106fe9ae3661d9"
+      }
+    ],
+    "source_date": "2025-04-18",
+    "evidence_count": 1,
+    "category": "one_off_event",
+    "durability": "milestone_event",
+    "importance": 2,
+    "stability_days": 100
+  }
+]

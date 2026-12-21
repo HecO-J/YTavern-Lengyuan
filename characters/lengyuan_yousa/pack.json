@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "lengyuan_yousa",
+  "version": "v0.1.0",
+  "update_repo": "HecO-J/YTavern-Lengyuan",
+  "display_name": "泠鸢yousa",
+  "app_title": "YTavern",
+  "subtitle": "",
+  "character_nickname": "阿鸢",
+  "default_user_name": "鸟蛋",
+  "default_session_title": "与阿鸢的日常闲聊",
+  "card_file": "characters/lengyuan_yousa.json",
+  "world_info_file": "world_info/world_info_lengyuan.json",
+  "seed_memory_dir": "seed_memory",
+  "default_preset_id": "default_companion",
+  "presets_dir": "presets",
+  "default_emotion": "default_warm",
+  "audition_sample_text": "哎呀，你今天总算来找我聊天啦，猜猜我刚刚在做啥？",
+  "hotword_rules": [
+    {
+      "pattern": "泠鸢\\s*yousa",
+      "replacement": "泠鸢幽萨"
+    },
+    {
+      "pattern": "\\byousa\\b",
+      "replacement": "幽萨"
+    }
+  ],
+  "cover_image": "../../data/themes/shared/avatar_yousa.png",
+  "cutout_image": "../../data/themes/shared/cutout_yousa.png",
+  "default_live2d_model_id": "magpie_guofeng_v2",
+  "default_live2d_view": "近景",
+  "themes_manifest": "../../data/themes/themes_manifest.json",
+  "emotions_file": "../../data/emotions/emotion_presets.json",
+  "soundboard_dir": "../../data/soundboard",
+  "soundboard_labels": {
+    "hmm_think": "思考声",
+    "laugh_hehe": "嘿嘿笑",
+    "laugh_soft": "轻笑"
+  },
+  "stage_outfits_dir": "../../data/stage/outfits",
+  "default_stage_outfit_id": "pink_r05_mtoon",
+  "reference_stage_outfit_id": "pink_r05_mtoon",
+  "cosyvoice3_lora_dir": "../../data/voice_lora/yousa_v2",
+  "training_exclusions": {
+    "held_out_stems": ["20260829", "20261017"],
+    "reserved_files": [
+      "p03.m4s_0042558080_0042800640.wav",
+      "p02.m4s_0030824000_0031036160.wav",
+      "p06.m4s_0033205120_0033409920.wav"
+    ],
+    "reserved_substrings": [
+      "与别人的这种关系的话",
+      "我成有钱人了",
+      "毕竟有这么多衣服",
+      "海南感受过一次梅雨"
+    ]
+  },
+  "gsv_gpt_weight": "lengyuan_v2pp_2026_v2-e15.ckpt",
+  "gsv_sovits_weight": "lengyuan_v2pp_2026_v2_e8_s1736.pth",
+  "corner_mascot_enabled": true,
+  "quick_replies": [
+    {
+      "id": "qr_music",
+      "label": "阿鸢在哼哪首？",
+      "text": "阿鸢，你最近总在哼哪首歌呀？",
+      "category": "创作",
+      "enabled": true,
+      "send_mode": "send"
+    },
+    {
+      "id": "qr_continue",
+      "label": "讲个小趣事",
+      "text": "阿鸢，讲件最近把你逗乐的事儿嘛。",
+      "category": "日常",
+      "enabled": true,
+      "send_mode": "send"
+    },
+    {
+      "id": "qr_comfort",
+      "label": "今天有点累",
+      "text": "今天有点累，阿鸢哄哄我嘛。",
+      "category": "陪伴",
+      "enabled": true,
+      "send_mode": "send"
+    },
+    {
+      "id": "qr_vent",
+      "label": "我想吐槽…",
+      "text": "阿鸢，我得跟你吐槽一下，",
+      "category": "日常",
+      "enabled": true,
+      "send_mode": "fill"
+    },
+    {
+      "id": "qr_night",
+      "label": "睡前聊两句",
+      "text": "还没睡着，阿鸢陪我说两句悄悄话吧。",
+      "category": "夜晚",
+      "enabled": true,
+      "send_mode": "send"
+    }
+  ],
+  "is_default_pack": true,
+  "legacy_data_fallback": true,
+  "legacy_default_user_name": "鸟蛋"
+}
