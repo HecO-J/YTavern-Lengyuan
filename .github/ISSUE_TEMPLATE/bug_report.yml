@@ -18,7 +18,7 @@ body:
     attributes:
       label: YTavern 版本
       description: 在「设置 → 关于」中查看，请一并填写角色包版本。无法启动时请填写下载的版本。
-      placeholder: YTavern v0.1.2，角色包 v0.1.0
+      placeholder: YTavern v0.1.2，角色包 v0.1.1
     validations:
       required: true
   - type: dropdown

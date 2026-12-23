@@ -1,6 +1,6 @@
 # YTavern 示范角色包 · 泠鸢yousa
 
-本角色包需配合 [YTavern 主框架](https://github.com/HecO-J/YTavern) 运行。内置角色档案、100 条世界书条目、专用预设与 75 条背景记忆，按安装档位提供立绘、主题、Live2D、10 套 3D 衣装和语音微调权重。
+本角色包需配合 [YTavern 主框架](https://github.com/HecO-J/YTavern) 运行。内置角色档案、100 条世界书条目、专用预设与 75 条背景记忆，按安装档位提供立绘、主题、Live2D、9 套 3D 衣装和语音微调权重。
 
 > **授权与使用范围**　本包为粉丝自制的非官方同人作品，已获泠鸢yousa创作组许可，可免费公开供个人学习与非商业互动体验。**禁止商用或打包售卖。请勿将 AI 生成的对话、声音或画面冒充本人言行传播。** 详见[素材使用说明](ASSETS-NOTICE.md)与[代码许可](LICENSE)。
 
@@ -18,7 +18,9 @@
 
 ## 快速安装（推荐交给 AI 助手）
 
-推荐搭配 **YTavern v0.1.2** 使用。示范角色包的资源版本仍为 **v0.1.0**，已安装该角色包的用户无需重复下载。
+推荐搭配 **YTavern v0.1.2** 使用。当前角色包为 **[v0.1.1](https://github.com/HecO-J/YTavern-Lengyuan/releases/tag/v0.1.1)**。
+
+已安装旧版的用户可继续使用原目录。如需换用新版，请按[安装指南](docs/install.md#从旧版换用新版)在新目录安装，避免覆盖原有资料。
 
 可以将下面的指令复制给 **Codex、Claude Code、Antigravity 或 Cursor** 等 AI 助手。
 
@@ -55,9 +57,9 @@
 
 | 档位 | 角色包包含内容 | 角色包下载量 | 含主框架合计 |
 | :--- | :--- | ---: | ---: |
-| **`minimal`** | 立绘、主题、Live2D、参考音与音效 | 1 包 · 44.57 MiB | 3 包 · 60.82 MiB |
-| **`standard`** | 最小档全部内容，另含 10 套 3D 衣装与 CosyVoice 3 LoRA 权重 | 3 包 · 205.34 MiB | 6 包 · 256.55 MiB |
-| **`full`** | 标准档全部内容，另含 GPT-SoVITS 两份权重 | 4 包 · 494.71 MiB | 7 包 · 545.93 MiB |
+| **`minimal`** | 立绘、主题、Live2D、参考音与音效 | 1 包 · 44.47 MiB | 3 包 · 60.72 MiB |
+| **`standard`** | 最小档全部内容，另含 9 套 3D 衣装与 CosyVoice 3 LoRA 权重 | 3 包 · 195.35 MiB | 6 包 · 246.56 MiB |
+| **`full`** | 标准档全部内容，另含 GPT-SoVITS 两份权重 | 4 包 · 484.73 MiB | 7 包 · 535.94 MiB |
 
 > 主框架的 `standard` 和 `full` 档位提供 3D 舞台播放器。使用本地语音朗读前，请按[框架安装指南](https://github.com/HecO-J/YTavern/blob/main/docs/install.md)另行准备对应的语音环境。
 

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "release_repo": "HecO-J/YTavern-Lengyuan",
-  "tag": "v0.1.0",
+  "tag": "v0.1.1",
   "mirror_base": "",
   "bundles": [
     {
@@ -9,11 +9,11 @@
       "character_id": "lengyuan_yousa",
       "tier": "minimal",
       "target_dir": "data",
-      "size_mb": 44.566,
-      "sha256": "da181d480e585cb3ff6c38af0169dbb3f6e721add8502240a9d2d173e10cd27f",
+      "size_mb": 44.468,
+      "sha256": "716fd465bb47e5035ea174c62d3dea5ec65d4c2b63e84e6f88d09a7f1ce02f1f",
       "filename": "yousa_core_media.zip",
       "urls": [
-        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.0/yousa_core_media.zip"
+        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.1/yousa_core_media.zip"
       ],
       "files": [
         "emotions/bright_smile_nice.wav",
@@ -79,8 +79,6 @@
         "themes/wardrobe/seagull_liltoon/scene.webp",
         "themes/wardrobe/shiying_v2_liltoon/scene-thumb.webp",
         "themes/wardrobe/shiying_v2_liltoon/scene.webp",
-        "themes/wardrobe/stage_star_liltoon/scene-thumb.webp",
-        "themes/wardrobe/stage_star_liltoon/scene.webp",
         "themes/wardrobe/starry_cat_liltoon/scene-thumb.webp",
         "themes/wardrobe/starry_cat_liltoon/scene.webp"
       ]
@@ -90,11 +88,11 @@
       "character_id": "lengyuan_yousa",
       "tier": "standard",
       "target_dir": "data/stage/outfits",
-      "size_mb": 111.788,
-      "sha256": "d30e47a327eebf4e8fecb3522fa2fc84346b331ec410b84b7ee40e5332830cbc",
+      "size_mb": 101.903,
+      "sha256": "95b2d4bcb133cf5b40f7ad2274eab09d9f4fa4acb27294f3e9281d919440e01d",
       "filename": "yousa_stage_outfits.zip",
       "urls": [
-        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.0/yousa_stage_outfits.zip"
+        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.1/yousa_stage_outfits.zip"
       ],
       "files": [
         "dark_choco_liltoon/model.yousapack",
@@ -121,9 +119,6 @@
         "shiying_v2_liltoon/model.yousapack",
         "shiying_v2_liltoon/outfit.json",
         "shiying_v2_liltoon/thumb.png",
-        "stage_star_liltoon/model.yousapack",
-        "stage_star_liltoon/outfit.json",
-        "stage_star_liltoon/thumb.png",
         "starry_cat_liltoon/model.yousapack",
         "starry_cat_liltoon/outfit.json",
         "starry_cat_liltoon/thumb.png"
@@ -138,7 +133,7 @@
       "sha256": "780dbbfd2303e8a24e75c39d4ba59beafb7dc2b74ab02ef42000f3aded5adc50",
       "filename": "yousa_cosyvoice3_lora.zip",
       "urls": [
-        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.0/yousa_cosyvoice3_lora.zip"
+        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.1/yousa_cosyvoice3_lora.zip"
       ],
       "files": [
         "flow_lora_best.pt",
@@ -155,7 +150,7 @@
       "sha256": "f087c5d6c3d26dad07fcb11f43232e7da6108a87ab49f27ae4d66aad4b98d398",
       "filename": "yousa_gsv_weights.zip",
       "urls": [
-        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.0/yousa_gsv_weights.zip"
+        "https://github.com/HecO-J/YTavern-Lengyuan/releases/download/v0.1.1/yousa_gsv_weights.zip"
       ],
       "files": [
         "gpt/lengyuan_v2pp_2026_v2-e15.ckpt",
