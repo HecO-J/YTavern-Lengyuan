@@ -12,7 +12,7 @@
 ### 变更
 
 - 更新与 YTavern v0.1.2 配套的安装说明。角色包仍使用 v0.1.0 的四份资源，已安装的用户无需重新下载。
-- 主分支自有脚本与配置采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可。[素材使用说明](LICENSE-ASSETS.md)补充创作组的非盈利二创许可及适用范围。
+- 主分支自有脚本与配置采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可。[素材使用说明](ASSETS-NOTICE.md)列明创作组许可的适用范围、素材来源与作者署名。
 
 ## [v0.1.0] - 2026-12-21
 

@@ -1,10 +1,10 @@
-# YTavern 官方示范角色包 · 泠鸢
+# YTavern 示范角色包 · 泠鸢yousa
 
 本角色包需配合 [YTavern 主框架](https://github.com/HecO-J/YTavern) 运行。内置角色档案、100 条世界书条目、专用预设与 75 条背景记忆，按安装档位提供立绘、主题、Live2D、10 套 3D 衣装和语音微调权重。
 
-> **授权与使用范围**　本示范角色包已向泠鸢yousa创作组提交项目说明并获非盈利二创许可，仅限个人学习与非商业互动体验。**禁止商用或打包售卖。请勿将 AI 生成的对话、声音或画面冒充本人言行传播。** 详见[素材使用说明](LICENSE-ASSETS.md)与[代码许可](LICENSE)。
+> **授权与使用范围**　本包为粉丝自制的非官方同人作品，已获泠鸢yousa创作组许可，可免费公开供个人学习与非商业互动体验。**禁止商用或打包售卖。请勿将 AI 生成的对话、声音或画面冒充本人言行传播。** 详见[素材使用说明](ASSETS-NOTICE.md)与[代码许可](LICENSE)。
 
-[快速安装](#快速安装推荐交给-ai-助手) · [档位与资源](#档位与资源体积) · [更新日志](CHANGELOG.md) · [素材使用说明](LICENSE-ASSETS.md) · [反馈与交流](#反馈与交流)
+[快速安装](#快速安装推荐交给-ai-助手) · [档位与资源](#档位与资源体积) · [更新日志](CHANGELOG.md) · [素材使用说明](ASSETS-NOTICE.md) · [反馈与交流](#反馈与交流)
 
 ---
 
@@ -23,7 +23,7 @@
 可以将下面的指令复制给 **Codex、Claude Code、Antigravity 或 Cursor** 等 AI 助手。
 
 ```text
-请帮我部署 YTavern 主框架（https://github.com/HecO-J/YTavern）并加装官方示范角色包（https://github.com/HecO-J/YTavern-Lengyuan）。
+请帮我部署 YTavern 主框架（https://github.com/HecO-J/YTavern）并加装「YTavern 示范角色包 · 泠鸢yousa」（https://github.com/HecO-J/YTavern-Lengyuan）。
 
 1. 先询问安装目录。如我未指定，请推荐一个空间充足的非 C 盘目录，确认后再将两个仓库并排放置。若已有主框架，请先核对版本和安装位置。
 2. 阅读主框架内的 `.agents/skills/setup-tavern/SKILL.md`，先检查本机配置，用通俗中文说明适合安装的档位（minimal / standard / full）。若我表示不熟悉或由你决定，请根据本机硬件选择最稳妥的档位，完成框架和角色包安装。
@@ -72,6 +72,14 @@
 
 ---
 
-## 许可与声明
+## 关于本角色包
 
-本仓库自有脚本与配置采用 **[PolyForm Noncommercial 1.0.0](LICENSE)** 许可（Copyright © 2026 HecO-J）。角色文本、记忆、图像、模型、声音与微调权重的权利归各自权利人所有，使用范围与署名要求见[素材使用说明](LICENSE-ASSETS.md)。AI 生成的内容可能存在偏差，不代表本人观点或言论。
+本仓库由粉丝制作，是基于 YTavern 的非官方、非营利同人技术演示包。本项目已向泠鸢yousa创作组报备，获得非营利二次创作许可，可公开供粉丝免费体验。
+
+泠鸢yousa 本人的姓名、肖像及声音权益由本人依法享有。角色形象、音乐作品、录音、插画、模型等相关权益分别归泠鸢yousa 本人、官方团队及其他相关权利人所有。
+
+请遵守泠鸢官方现行二次创作规范及各项素材的原有许可。如官方或相关权利人要求修改或下架，我们将第一时间配合处理。
+
+本仓库自有脚本与配置采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可（Copyright © 2026 HecO-J）。角色与素材另有使用限制。生成内容可能存在偏差，不代表本人观点或言论。
+
+[泠鸢yousa 的哔哩哔哩官方空间](https://space.bilibili.com/282994) · [素材使用与署名说明](ASSETS-NOTICE.md)
